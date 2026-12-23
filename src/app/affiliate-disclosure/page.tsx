@@ -35,9 +35,8 @@ export default function AffiliateDisclosurePage() {
           Clicking an affiliate link and making a purchase never increases the price you pay.
           Editorial recommendations, sizing formulas, and archival material evaluations are written
           independently based on structural framing tolerances, bevel-core chemistry, and hardware
-          compatibility. Every outbound Amazon affiliate link on this site is explicitly tagged with{" "}
-          <code>rel=&quot;nofollow sponsored&quot;</code> in full compliance with Google Search
-          Essentials.
+          compatibility. Every outbound Amazon link on this site is clearly disclosed as an
+          affiliate link in full compliance with FTC endorsement guidelines.
         </p>
       </div>
     </div>
