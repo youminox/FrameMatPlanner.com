@@ -8,6 +8,7 @@ import SmoothScroll from "@/components/SmoothScroll";
 import ClientEffects from "@/components/ClientEffects";
 import ChatWidget from "@/components/ChatWidget";
 import { ADSENSE_CLIENT, SITE_DOMAIN, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -82,6 +83,7 @@ export default function RootLayout({
         <main>{children}</main>
         <Footer />
         <ChatWidget />
+              <AmazonClickTracker />
       </body>
     </html>
   );
